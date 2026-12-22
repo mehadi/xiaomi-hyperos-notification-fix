@@ -50,19 +50,31 @@
 
 ## Quick start
 
-You need a computer with [ADB](https://developer.android.com/tools/releases/platform-tools) for the install. On macOS, get it with `brew install android-platform-tools`.
+If your phone accepts the APK directly, you don't need a computer or developer mode.
 
-**1. Download** `Thaw-<version>.apk` from the [Releases page](https://github.com/mehadi/xiaomi-hyperos-notification-fix/releases).
+**1. Download** `Thaw-<version>.apk` from the [Releases page](https://github.com/mehadi/xiaomi-hyperos-notification-fix/releases) and open it to install. If your phone refuses, [install it with ADB](#if-the-apk-wont-install) instead.
 
-**2. Install it.** Turn on USB debugging, connect the phone, then run:
+**2. Open Thaw** and allow everything marked **Required** under **Permissions**. For battery, choose **No restrictions**.
 
-```bash
-adb install -r --bypass-low-target-sdk-block ~/Downloads/Thaw-*.apk
-```
+**3. Check the status.** When Thaw says **Protected**, you're done.
 
-**3. Finish on the phone.** Open Thaw and allow everything marked **Required** under **Permissions**. For battery, choose **No restrictions**.
+If Android warns that the app was built for an older version, tap **OK**.
 
-When Thaw says **Protected**, you're done and can turn USB debugging off again. If Android warns that the app was built for an older version, tap **OK**.
+### If the APK won't install
+
+Some Android versions block apps built for older versions, and [Thaw has to be one](#good-to-know). Installing from a computer gets around that:
+
+1. Install [ADB](https://developer.android.com/tools/releases/platform-tools) on the computer. On macOS, run `brew install android-platform-tools`.
+2. On the phone, turn on **Developer options**, then turn on **USB debugging** in it.
+3. Connect the phone and run:
+
+   ```bash
+   adb install -r --bypass-low-target-sdk-block ~/Downloads/Thaw-*.apk
+   ```
+
+4. Carry on from step 2 above. You can turn USB debugging off again.
+
+### Build it yourself
 
 <details>
 <summary>Build it yourself on a Mac</summary>
@@ -205,7 +217,7 @@ It can list freezes from before you installed Thaw, so look at the times.
 
 ## Good to know
 
-- **Thaw targets Android API 22 on purpose.** Newer targets aren't allowed to change this setting. That's why Android 14 and later need the extra flag in the install command.
+- **Thaw targets Android API 22 on purpose.** Newer targets aren't allowed to change this setting. That's why some phones on Android 14 or later refuse the APK unless you install it with ADB.
 - **A HyperOS update could break it**, because the setting is internal to Xiaomi.
 - **Some delays are normal.** Android can hold low-urgency messages while the phone is idle.
 - **To uninstall,** remove it like any other app.
