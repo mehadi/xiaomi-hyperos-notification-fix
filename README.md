@@ -41,6 +41,11 @@
 </tr>
 </table>
 
+<p align="center">
+  <img src="docs/screenshots/status.png" width="300" alt="Thaw showing Protected, with Google Play services, Google Services Framework and Thaw on the protected list"><br>
+  <sub>Thaw 0.1.1-beta on a Xiaomi 18 Pro</sub>
+</p>
+
 ## Quick start
 
 You need a computer with [ADB](https://developer.android.com/tools/releases/platform-tools) for the install. On macOS, get it with `brew install android-platform-tools`.
