@@ -47,7 +47,7 @@ jobs:
             grep -q "targetSdkVersion:'22'" badging.txt
             grep -q "application-icon-" badging.txt
             "$BT/apksigner" verify "$apk"
-            for c in Guard GuardService MainActivity ManageActivity PickerActivity Receiver; do
+            for c in Appearance Guard GuardService MainActivity ManageActivity PickerActivity Receiver; do
               "$BT/dexdump" "$apk" 2>/dev/null | grep -q "Lme/mehadi/hyperosnotificationfix/$c;" \
                 || { echo "missing class $c in $apk"; exit 1; }
             done

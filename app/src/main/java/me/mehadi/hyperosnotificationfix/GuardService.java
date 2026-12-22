@@ -22,7 +22,8 @@ import java.util.ArrayDeque;
  * Runs as a minimal foreground service so the process stays alive to observe changes.
  */
 public class GuardService extends Service {
-    private static final String CHANNEL = "guard";
+    /** The always-on notification. Users can turn this channel off without stopping the guard. */
+    static final String CHANNEL = "guard";
     private static final String ALERT_CHANNEL = "alerts";
     private static final int ALERT_ID = 2;
 
@@ -170,6 +171,11 @@ public class GuardService extends Service {
         b.setSmallIcon(R.drawable.ic_notification)
                 .setContentTitle("Thaw is keeping notifications alive")
                 .setOngoing(true);
+        if (Build.VERSION.SDK_INT >= 31) {
+            // Android otherwise waits 10 seconds to show this. If the user turns the channel off
+            // before it was ever shown, Android turns it back on at the next start.
+            b.setForegroundServiceBehavior(Notification.FOREGROUND_SERVICE_IMMEDIATE);
+        }
         startForeground(1, b.build());
     }
 }

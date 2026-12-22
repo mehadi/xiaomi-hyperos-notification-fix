@@ -12,11 +12,21 @@
     <string name="status_bad_permission">Thaw isn\'t allowed to change system settings, so it can\'t protect your notifications.</string>
     <string name="status_bad_missing">Some apps are missing from the system list, so HyperOS may freeze them.</string>
     <string name="fix_permission">Allow in settings</string>
+    <string name="continue_setup">Continue setup</string>
+    <string name="setup_progress">%1$d of %2$d allowed. Next: %3$s</string>
+    <string name="stat_check">Last check</string>
+    <string name="stat_repairs">Repairs made</string>
     <string name="repair_now">Repair now</string>
     <string name="repaired">Repaired</string>
     <string name="repair_failed">Couldn\'t repair the list. Thaw will keep trying. Copy report under Technical details has the reason.</string>
 
-    <string name="protected_apps">Protected apps</string>
+    <string name="theme_button">Theme: %1$s</string>
+    <string name="theme_system">Same as phone</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="your_apps">Your apps</string>
+    <string name="add_app_hint">Most apps don\'t need this. Add one only if its notifications still arrive late.</string>
+    <string name="tile_missing">Missing</string>
     <string name="on_list">On the system list</string>
     <string name="on_list_always">Always protected</string>
     <string name="not_on_list">Missing from the system list</string>
@@ -51,10 +61,14 @@
     <string name="permission_autostart_why">Starts Thaw again after a reboot</string>
     <string name="permission_alerts">Notifications</string>
     <string name="permission_alerts_why">Tells you if a repair keeps failing</string>
+    <string name="permission_guard">Always-on notification</string>
+    <string name="permission_guard_why">Safe to turn off. Thaw keeps working without it</string>
+    <string name="state_shown">Shown</string>
+    <string name="state_hidden">Hidden</string>
     <string name="permissions_note">Thaw has no internet access. Android also lets it start with the phone and keep a background service running, without asking you.</string>
 
     <string name="details">Technical details</string>
-    <string name="details_summary">Last check %1$s</string>
+    <string name="details_summary">System list and bug report</string>
     <string name="last_check">Last check: %1$s</string>
     <string name="never">never</string>
     <string name="repairs">Repairs so far: %1$d</string>

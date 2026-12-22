@@ -1,6 +1,7 @@
 package me.mehadi.hyperosnotificationfix;
 
 import android.app.Activity;
+import android.content.Context;
 import android.content.Intent;
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
@@ -59,6 +60,12 @@ public class PickerActivity extends Activity {
     private List<App> all; // null while loading
     private List<App> visible = new ArrayList<App>();
     private Set<String> onList;
+
+    @Override
+    protected void attachBaseContext(Context base) {
+        super.attachBaseContext(base);
+        Appearance.apply(this);
+    }
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {

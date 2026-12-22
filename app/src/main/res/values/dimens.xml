@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Space beside the cards, so lines stay readable on wide screens. -->
+    <dimen name="screen_side">16dp</dimen>
+    <dimen name="app_bar_side">24dp</dimen>
+</resources>

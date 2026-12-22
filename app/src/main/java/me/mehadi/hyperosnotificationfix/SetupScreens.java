@@ -36,6 +36,13 @@ final class SetupScreens {
                 .putExtra(Settings.EXTRA_APP_PACKAGE, c.getPackageName());
     }
 
+    /** The switch for the always-on notification alone. Needs Android 8. */
+    static Intent guardNotification(Context c) {
+        return new Intent(Settings.ACTION_CHANNEL_NOTIFICATION_SETTINGS)
+                .putExtra(Settings.EXTRA_APP_PACKAGE, c.getPackageName())
+                .putExtra(Settings.EXTRA_CHANNEL_ID, GuardService.CHANNEL);
+    }
+
     /** Xiaomi's battery page for this app. Not a public screen, so it may be missing. */
     static Intent battery(Context c) {
         return new Intent().setClassName("com.miui.securitycenter",

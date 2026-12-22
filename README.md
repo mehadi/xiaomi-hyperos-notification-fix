@@ -42,10 +42,10 @@
 </table>
 
 <p align="center">
-  <img src="docs/screenshots/status.png" width="300" alt="Thaw showing Protected, with Google Play services, Google Services Framework and Thaw on the protected list">
+  <img src="docs/screenshots/status.png" width="300" align="top" alt="Thaw showing Protected, the last check, six repairs made, and the three apps it always protects">
   &nbsp;&nbsp;
-  <img src="docs/screenshots/permissions.png" width="300" alt="Thaw's Permissions section, with every required permission allowed"><br>
-  <sub>Thaw 0.1.1-beta on a Xiaomi 18 Pro</sub>
+  <img src="docs/screenshots/permissions.png" width="300" align="top" alt="Thaw's Permissions section, with every required permission allowed"><br>
+  <sub>On a Xiaomi 18 Pro. Left: the home screen in 0.1.2-beta. Right: Permissions in 0.1.1-beta.</sub>
 </p>
 
 ## Quick start
@@ -218,6 +218,7 @@ It can list freezes from before you installed Thaw, so look at the times.
 ## Good to know
 
 - **Thaw targets Android API 22 on purpose.** Newer targets aren't allowed to change this setting. That's why some phones on Android 14 or later refuse the APK unless you install it with ADB.
+- **You can hide the always-on notification.** In Thaw, open **Permissions → Always-on notification** and turn it off. Thaw keeps working.
 - **A HyperOS update could break it**, because the setting is internal to Xiaomi.
 - **Some delays are normal.** Android can hold low-urgency messages while the phone is idle.
 - **To uninstall,** remove it like any other app.

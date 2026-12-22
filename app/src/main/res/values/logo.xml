@@ -7,5 +7,6 @@
     <color name="logo_ice">#C5F4EC</color>
     <color name="on_hero">#FFFFFF</color>
     <color name="on_hero_secondary">#C9DEDC</color>
+    <color name="on_hero_tile">#1AFFFFFF</color>
     <color name="on_orange">#06292C</color>
 </resources>

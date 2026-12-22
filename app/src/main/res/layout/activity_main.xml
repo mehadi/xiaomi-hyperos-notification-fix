@@ -1,21 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical">
 
-    <TextView
-        android:id="@+id/app_bar"
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:clipToPadding="false"
         android:gravity="center_vertical"
         android:minHeight="64dp"
-        android:paddingStart="24dp"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/app_bar_side"
         android:paddingTop="8dp"
-        android:paddingEnd="24dp"
-        android:paddingBottom="8dp"
-        android:textColor="@color/text_secondary"
-        android:textSize="16sp" />
+        android:paddingEnd="@dimen/app_bar_side"
+        android:paddingBottom="8dp">
+
+        <TextView
+            android:id="@+id/app_bar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textColor="@color/text_secondary"
+            android:textSize="16sp" />
+
+        <!-- MainActivity sets the icon and description to match the current choice. -->
+        <ImageButton
+            android:id="@+id/theme"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="-12dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:tint="@color/text"
+            tools:ignore="ContentDescription" />
+    </LinearLayout>
 
     <ScrollView
         android:id="@+id/scroll"
@@ -28,57 +48,170 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:paddingStart="16dp"
+            android:paddingStart="@dimen/screen_side"
             android:paddingTop="8dp"
-            android:paddingEnd="16dp"
+            android:paddingEnd="@dimen/screen_side"
             android:paddingBottom="32dp">
 
-            <LinearLayout
+            <FrameLayout
                 android:id="@+id/hero"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="@drawable/hero"
-                android:orientation="vertical"
-                android:padding="24dp">
+                android:background="@drawable/hero">
 
                 <ImageView
-                    android:id="@+id/status_icon"
-                    android:layout_width="64dp"
-                    android:layout_height="64dp"
-                    android:layout_marginStart="-9dp"
-                    android:importantForAccessibility="no" />
+                    android:layout_width="240dp"
+                    android:layout_height="240dp"
+                    android:layout_gravity="top|end"
+                    android:layout_marginTop="-56dp"
+                    android:layout_marginEnd="-72dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/hero_ring" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="24dp">
+
+                    <ImageView
+                        android:id="@+id/status_icon"
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_marginStart="-9dp"
+                        android:importantForAccessibility="no" />
+
+                    <TextView
+                        android:id="@+id/status_title"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:accessibilityLiveRegion="polite"
+                        android:fontFamily="sans-serif-medium"
+                        android:textColor="@color/on_hero"
+                        android:textSize="32sp" />
+
+                    <TextView
+                        android:id="@+id/status_detail"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:accessibilityLiveRegion="polite"
+                        android:lineSpacingMultiplier="1.15"
+                        android:textColor="@color/on_hero_secondary"
+                        android:textSize="16sp" />
+
+                    <LinearLayout
+                        android:id="@+id/stats"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp"
+                        android:baselineAligned="false"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:background="@drawable/stat_background"
+                            android:focusable="true"
+                            android:orientation="vertical"
+                            android:padding="16dp">
+
+                            <TextView
+                                android:id="@+id/stat_check"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif-medium"
+                                android:textColor="@color/on_hero"
+                                android:textSize="20sp" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="@string/stat_check"
+                                android:textColor="@color/on_hero_secondary"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="8dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/stat_background"
+                            android:focusable="true"
+                            android:orientation="vertical"
+                            android:padding="16dp">
+
+                            <TextView
+                                android:id="@+id/stat_repairs"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif-medium"
+                                android:textColor="@color/on_hero"
+                                android:textSize="20sp" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="@string/stat_repairs"
+                                android:textColor="@color/on_hero_secondary"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/setup"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp"
+                        android:orientation="vertical">
+
+                        <ProgressBar
+                            android:id="@+id/setup_progress"
+                            style="@android:style/Widget.Material.ProgressBar.Horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="8dp"
+                            android:importantForAccessibility="no"
+                            android:progressBackgroundTint="@color/on_hero"
+                            android:progressTint="@color/logo_orange" />
+
+                        <TextView
+                            android:id="@+id/setup_text"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:textColor="@color/on_hero"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+
+                    <Button
+                        android:id="@+id/fix"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp"
+                        android:background="@drawable/button_background"
+                        android:fontFamily="sans-serif-medium"
+                        android:minHeight="56dp"
+                        android:stateListAnimator="@null"
+                        android:textAllCaps="false"
+                        android:textColor="@color/on_orange"
+                        android:textSize="17sp" />
+                </LinearLayout>
+            </FrameLayout>
+
+            <LinearLayout
+                android:id="@+id/always_section"
+                style="@style/Section">
 
                 <TextView
-                    android:id="@+id/status_title"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="20dp"
-                    android:accessibilityLiveRegion="polite"
-                    android:textColor="@color/on_hero"
-                    android:textSize="32sp" />
+                    style="@style/SectionTitle"
+                    android:text="@string/on_list_always" />
 
-                <TextView
-                    android:id="@+id/status_detail"
-                    android:accessibilityLiveRegion="polite"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:lineSpacingMultiplier="1.1"
-                    android:textColor="@color/on_hero_secondary"
-                    android:textSize="16sp" />
-
-                <Button
-                    android:id="@+id/fix"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="24dp"
-                    android:background="@drawable/button_background"
-                    android:fontFamily="sans-serif-medium"
-                    android:minHeight="56dp"
-                    android:stateListAnimator="@null"
-                    android:textAllCaps="false"
-                    android:textColor="@color/on_orange"
-                    android:textSize="17sp" />
+                <LinearLayout
+                    android:id="@+id/always"
+                    style="@style/Card" />
             </LinearLayout>
 
             <LinearLayout
@@ -87,7 +220,7 @@
 
                 <TextView
                     style="@style/SectionTitle"
-                    android:text="@string/protected_apps" />
+                    android:text="@string/your_apps" />
 
                 <LinearLayout
                     android:id="@+id/apps"

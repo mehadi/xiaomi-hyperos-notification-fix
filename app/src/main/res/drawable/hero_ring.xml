@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The logo, large and faint, behind the status card. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <group
+        android:translateX="-22"
+        android:translateY="-23">
+        <path
+            android:pathData="M77.56,50.42A24,24 0,1 1,56.58 31.44"
+            android:strokeWidth="9.5"
+            android:strokeAlpha="0.08"
+            android:strokeColor="@color/on_hero"
+            android:strokeLineCap="round" />
+        <path
+            android:fillAlpha="0.08"
+            android:fillColor="@color/on_hero"
+            android:pathData="M74,25.5a8.5,8.5 0,1 1,0 17a8.5,8.5 0,1 1,0 -17z" />
+    </group>
+</vector>
