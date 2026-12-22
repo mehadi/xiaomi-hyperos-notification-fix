@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Thaw</string>
+
+    <string name="byline" translatable="false">by Mehadi Hasan</string>
+
+    <string name="status_good">Protected</string>
+    <string name="status_good_detail">HyperOS won\'t freeze Google Play services, so notifications can arrive while the screen is off.</string>
+    <string name="status_unfinished">Protected for now</string>
+    <string name="status_good_unfinished">Finish the permissions below so Google Play services stays protected.</string>
+    <string name="status_bad">Action needed</string>
+    <string name="status_bad_permission">Thaw isn\'t allowed to change system settings, so it can\'t protect your notifications.</string>
+    <string name="status_bad_missing">Some apps are missing from the system list, so HyperOS may freeze them.</string>
+    <string name="fix_permission">Allow in settings</string>
+    <string name="repair_now">Repair now</string>
+    <string name="repaired">Repaired</string>
+    <string name="repair_failed">Couldn\'t repair the list. Thaw will keep trying. Copy report under Technical details has the reason.</string>
+
+    <string name="protected_apps">Protected apps</string>
+    <string name="on_list">On the system list</string>
+    <string name="on_list_always">Always protected</string>
+    <string name="not_on_list">Missing from the system list</string>
+    <string name="add_app">Add an app</string>
+    <string name="remove_app">Remove %1$s</string>
+    <string name="removed_app">%1$s removed</string>
+    <string name="removed_but_kept">%1$s removed. HyperOS put it on the system list itself, so it stays exempt.</string>
+    <string name="remove_failed">%1$s is no longer protected, but couldn\'t be taken off the system list yet</string>
+
+    <string name="permissions">Permissions</string>
+    <string name="permissions_done">Everything Thaw needs is allowed</string>
+    <plurals name="permissions_missing">
+        <item quantity="one">%1$d required permission left</item>
+        <item quantity="other">%1$d required permissions left</item>
+    </plurals>
+    <string name="expanded">Expanded</string>
+    <string name="collapsed">Collapsed</string>
+    <string name="permission_state">%1$s · %2$s</string>
+    <string name="required">Required</string>
+    <string name="optional">Optional</string>
+    <string name="state_allowed">Allowed</string>
+    <string name="state_not_allowed">Not allowed</string>
+    <string name="state_on">On</string>
+    <string name="state_turn_on">Turn it on for Thaw</string>
+    <string name="state_no_restrictions">No restrictions</string>
+    <string name="state_set_no_restrictions">Choose \"No restrictions\"</string>
+    <string name="permission_write">Change system settings</string>
+    <string name="permission_write_why">Puts Google Play services back on the system list</string>
+    <string name="permission_battery">Run in the background</string>
+    <string name="permission_battery_why">Lets Thaw notice when HyperOS changes the list</string>
+    <string name="permission_autostart">Autostart</string>
+    <string name="permission_autostart_why">Starts Thaw again after a reboot</string>
+    <string name="permission_alerts">Notifications</string>
+    <string name="permission_alerts_why">Tells you if a repair keeps failing</string>
+    <string name="permissions_note">Thaw has no internet access. Android also lets it start with the phone and keep a background service running, without asking you.</string>
+
+    <string name="details">Technical details</string>
+    <string name="details_summary">Last check %1$s</string>
+    <string name="last_check">Last check: %1$s</string>
+    <string name="never">never</string>
+    <string name="repairs">Repairs so far: %1$d</string>
+    <string name="full_list">Full system list:</string>
+    <string name="empty_list">(empty)</string>
+    <string name="copy_report">Copy report</string>
+    <string name="report_copied">Report copied</string>
+
+    <string name="back">Back</string>
+    <string name="picker_hint">Search all apps</string>
+    <string name="picker_note">Best for apps without a \"No restrictions\" battery option. Protected apps can use more battery.</string>
+    <string name="picker_empty">No apps found. You can also type a full package name, such as com.google.android.gm.</string>
+    <string name="picker_on_list">Already on the system list</string>
+    <string name="picker_add_package">Add this package name</string>
+    <string name="added_app">%1$s added</string>
+    <string name="add_failed">%1$s added, but the system list couldn\'t be changed yet</string>
+</resources>

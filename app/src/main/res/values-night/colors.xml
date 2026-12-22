@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#090C11</color>
+    <color name="surface">#161C24</color>
+    <color name="text">#E9EEF3</color>
+    <color name="text_secondary">#A3AFBC</color>
+    <color name="accent">#FF9A57</color>
+    <color name="bad">#FFB4AB</color>
+    <color name="ripple">#33FFFFFF</color>
+    <color name="hero">#142C4C</color>
+    <color name="hero_bad">#53201F</color>
+    <bool name="light_theme">false</bool>
+</resources>

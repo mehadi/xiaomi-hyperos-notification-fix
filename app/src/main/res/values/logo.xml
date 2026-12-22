@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The same in light and dark mode: these are only used on the logo or the status card. -->
+<resources>
+    <color name="logo_background">#10243E</color>
+    <color name="logo_orange">#FF8A3D</color>
+    <color name="logo_ice">#8FD8FF</color>
+    <color name="on_hero">#FFFFFF</color>
+    <color name="on_hero_secondary">#CBD6E2</color>
+    <color name="on_orange">#10243E</color>
+</resources>

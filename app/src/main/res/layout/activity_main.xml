@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/app_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:minHeight="64dp"
+        android:paddingStart="24dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="8dp"
+        android:textColor="@color/text_secondary"
+        android:textSize="16sp" />
+
+    <ScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="32dp">
+
+            <LinearLayout
+                android:id="@+id/hero"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/hero"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <ImageView
+                    android:id="@+id/status_icon"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:layout_marginStart="-9dp"
+                    android:importantForAccessibility="no" />
+
+                <TextView
+                    android:id="@+id/status_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:accessibilityLiveRegion="polite"
+                    android:textColor="@color/on_hero"
+                    android:textSize="32sp" />
+
+                <TextView
+                    android:id="@+id/status_detail"
+                    android:accessibilityLiveRegion="polite"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:lineSpacingMultiplier="1.1"
+                    android:textColor="@color/on_hero_secondary"
+                    android:textSize="16sp" />
+
+                <Button
+                    android:id="@+id/fix"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:background="@drawable/button_background"
+                    android:fontFamily="sans-serif-medium"
+                    android:minHeight="56dp"
+                    android:stateListAnimator="@null"
+                    android:textAllCaps="false"
+                    android:textColor="@color/on_orange"
+                    android:textSize="17sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/apps_section"
+                style="@style/Section">
+
+                <TextView
+                    style="@style/SectionTitle"
+                    android:text="@string/protected_apps" />
+
+                <LinearLayout
+                    android:id="@+id/apps"
+                    style="@style/Card" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/permissions_section"
+                style="@style/Section">
+
+                <LinearLayout
+                    android:id="@+id/permissions"
+                    style="@style/Card">
+
+                    <include
+                        android:id="@+id/permissions_header"
+                        layout="@layout/row" />
+
+                    <LinearLayout
+                        android:id="@+id/permissions_body"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="gone" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/details_section"
+                style="@style/Section"
+                android:layout_marginTop="12dp">
+
+                <LinearLayout
+                    android:id="@+id/details"
+                    style="@style/Card">
+
+                    <include
+                        android:id="@+id/details_header"
+                        layout="@layout/row" />
+
+                    <include
+                        android:id="@+id/details_body"
+                        layout="@layout/details"
+                        android:visibility="gone" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

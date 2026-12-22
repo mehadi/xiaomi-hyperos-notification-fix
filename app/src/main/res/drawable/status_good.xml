@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The logo. Plays once when protection comes back: the bell swings and a drop falls. -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector
+            android:width="64dp"
+            android:height="64dp"
+            android:viewportWidth="64"
+            android:viewportHeight="64">
+            <group
+                android:translateX="-22"
+                android:translateY="-23.1">
+                <group
+                    android:name="bell"
+                    android:pivotX="54"
+                    android:pivotY="26">
+                    <path
+                        android:fillColor="@color/logo_orange"
+                        android:pathData="M54,23.5c-2.5,0 -4.5,2 -4.5,4.5v1.2C41.7,31.2 36.5,38.2 36.5,46.5V56.5L31.3,63.9C30.1,65.7 31.3,68 33.5,68H74.5C76.7,68 77.9,65.7 76.7,63.9L71.5,56.5V46.5C71.5,38.2 66.3,31.2 58.5,29.2V28c0,-2.5 -2,-4.5 -4.5,-4.5z" />
+                </group>
+                <group android:name="drop">
+                    <path
+                        android:fillColor="@color/logo_ice"
+                        android:pathData="M54,71.5C54,71.5 48.2,77.3 48.2,80.9a5.8,5.8 0,0 0,11.6 0C59.8,77.3 54,71.5 54,71.5z" />
+                </group>
+            </group>
+        </vector>
+    </aapt:attr>
+    <target android:name="bell">
+        <aapt:attr name="android:animation">
+            <set android:ordering="sequentially">
+                <objectAnimator
+                    android:duration="90"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"
+                    android:propertyName="rotation"
+                    android:valueFrom="0"
+                    android:valueTo="-10" />
+                <objectAnimator
+                    android:duration="130"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"
+                    android:propertyName="rotation"
+                    android:valueFrom="-10"
+                    android:valueTo="7" />
+                <objectAnimator
+                    android:duration="140"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"
+                    android:propertyName="rotation"
+                    android:valueFrom="7"
+                    android:valueTo="0" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="drop">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:duration="300"
+                android:interpolator="@android:interpolator/fast_out_slow_in"
+                android:propertyName="translateY"
+                android:valueFrom="-8"
+                android:valueTo="0" />
+        </aapt:attr>
+    </target>
+</animated-vector>

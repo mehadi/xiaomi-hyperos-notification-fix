@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/details_text"
+        style="@style/Secondary"
+        android:lineSpacingMultiplier="1.2"
+        android:paddingStart="24dp"
+        android:paddingTop="4dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="12dp"
+        android:textIsSelectable="true" />
+
+    <Button
+        android:id="@+id/copy"
+        style="@style/TextButton"
+        android:text="@string/copy_report" />
+</LinearLayout>

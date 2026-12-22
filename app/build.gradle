@@ -1,0 +1,36 @@
+plugins {
+    id 'com.android.application'
+}
+
+def version = new Properties()
+rootProject.file('version.properties').withInputStream { version.load(it) }
+
+android {
+    namespace "me.mehadi.hyperosnotificationfix"
+
+    compileSdk 37
+
+    defaultConfig {
+        applicationId "me.mehadi.hyperosnotificationfix"
+
+        minSdk 21
+        targetSdk 22
+
+        versionCode version.versionCode.toInteger()
+        versionName version.versionName
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+dependencies {
+}
