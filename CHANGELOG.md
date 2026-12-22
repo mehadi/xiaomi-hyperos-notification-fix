@@ -2,6 +2,11 @@
 
 Each release needs a section here. `scripts/release.sh` uses it as the release notes.
 
+## 0.1.1-beta
+
+- New logo: a ring opened by a notification dot, in the app, its icons and its notifications
+- The status card is now teal to match
+
 ## 0.1.0-beta
 
 First release.

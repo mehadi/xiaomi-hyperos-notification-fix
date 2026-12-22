@@ -7,7 +7,7 @@
     <color name="accent">#B84A00</color>
     <color name="bad">#B3261E</color>
     <color name="ripple">#1F000000</color>
-    <color name="hero">#10243E</color>
+    <color name="hero">#0B464A</color>
     <color name="hero_bad">#4D1B1C</color>
     <bool name="light_theme">true</bool>
 </resources>

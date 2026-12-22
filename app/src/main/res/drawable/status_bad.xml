@@ -1,18 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- The bell without its drop, marked with an exclamation mark. -->
+<!-- The ring frozen shut, without its dot, around an exclamation mark. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="64dp"
     android:height="64dp"
     android:viewportWidth="64"
     android:viewportHeight="64">
     <group
-        android:translateX="-22"
-        android:translateY="-13.7">
+        android:scaleX="0.85"
+        android:scaleY="0.85"
+        android:translateX="-12.46"
+        android:translateY="-14.75">
+        <path
+            android:pathData="M54,31a24,24 0,1 1,0 48a24,24 0,1 1,0 -48z"
+            android:strokeWidth="9.5"
+            android:strokeColor="#FFB4AB"
+            android:strokeLineCap="round" />
         <path
             android:fillColor="#FFB4AB"
-            android:pathData="M54,23.5c-2.5,0 -4.5,2 -4.5,4.5v1.2C41.7,31.2 36.5,38.2 36.5,46.5V56.5L31.3,63.9C30.1,65.7 31.3,68 33.5,68H74.5C76.7,68 77.9,65.7 76.7,63.9L71.5,56.5V46.5C71.5,38.2 66.3,31.2 58.5,29.2V28c0,-2.5 -2,-4.5 -4.5,-4.5z" />
-        <path
-            android:fillColor="@color/hero_bad"
-            android:pathData="M54,37a2.6,2.6 0,0 1,2.6 2.6v10.8a2.6,2.6 0,0 1,-5.2 0V39.6A2.6,2.6 0,0 1,54 37zM54,56.4a3,3 0,1 1,0 6a3,3 0,1 1,0 -6z" />
+            android:pathData="M54,42.3a2.6,2.6 0,0 1,2.6 2.6v10.8a2.6,2.6 0,0 1,-5.2 0V44.9A2.6,2.6 0,0 1,54 42.3zM54,61.7a3,3 0,1 1,0 6a3,3 0,1 1,0 -6z" />
     </group>
 </vector>

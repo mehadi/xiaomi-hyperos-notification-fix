@@ -12,8 +12,8 @@
 <p align="center">
   <a href="https://github.com/mehadi/xiaomi-hyperos-notification-fix/actions/workflows/build.yml"><img src="https://github.com/mehadi/xiaomi-hyperos-notification-fix/actions/workflows/build.yml/badge.svg" alt="Build status"></a>
   <a href="https://github.com/mehadi/xiaomi-hyperos-notification-fix/releases"><img src="https://img.shields.io/github/v/release/mehadi/xiaomi-hyperos-notification-fix?include_prereleases&label=version&color=FF8A3D" alt="Latest version"></a>
-  <img src="https://img.shields.io/badge/root-not_required-10243E" alt="Root not required">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-10243E" alt="MIT License"></a>
+  <img src="https://img.shields.io/badge/root-not_required-0B464A" alt="Root not required">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0B464A" alt="MIT License"></a>
 </p>
 
 <table>
