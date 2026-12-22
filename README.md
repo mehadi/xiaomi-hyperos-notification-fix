@@ -42,7 +42,9 @@
 </table>
 
 <p align="center">
-  <img src="docs/screenshots/status.png" width="300" alt="Thaw showing Protected, with Google Play services, Google Services Framework and Thaw on the protected list"><br>
+  <img src="docs/screenshots/status.png" width="300" alt="Thaw showing Protected, with Google Play services, Google Services Framework and Thaw on the protected list">
+  &nbsp;&nbsp;
+  <img src="docs/screenshots/permissions.png" width="300" alt="Thaw's Permissions section, with every required permission allowed"><br>
   <sub>Thaw 0.1.1-beta on a Xiaomi 18 Pro</sub>
 </p>
 
